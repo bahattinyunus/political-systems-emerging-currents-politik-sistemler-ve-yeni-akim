@@ -2,6 +2,9 @@
 
 # 🧠🌍🌐 Politik Sistemler ve Yeni Akımlar (Political Systems & Emerging Currents)
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 Bu depo; insanın biyolojik karar alma mekanizmalarını (**Nöropolitik**), inanç sistemlerinin jeopolitik stratejilere yansımasını (**Teopolitik**) ve teknolojinin tetiklediği **Yeni Siyaset Akımları** üzerine detaylı literatür taramaları, kavramsal çerçeveler ve spesifik vaka analizleri içermektedir. Amacımız, geleneksel siyaset biliminin sınırlarını aşarak disiplinlerarası bir perspektifle modern siyasi dinamikleri anlamlandırmaktır.
 
 ## 📂 Depo Yapısı (Repository Structure)
